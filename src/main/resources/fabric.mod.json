@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "upgradedelytra",
+  "version": "${version}",
+  "name": "Upgraded Elytra",
+  "description": "Upgrade your elytra to get infinite rocket boosts by holding Ctrl.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.upgradedelytra.UpgradedElytra"],
+    "client": ["com.example.upgradedelytra.UpgradedElytraClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
